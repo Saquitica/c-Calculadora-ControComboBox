@@ -1,0 +1,9 @@
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\bin\Debug\Calculadora controcombobox.exe.config
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\bin\Debug\Calculadora controcombobox.exe
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\bin\Debug\Calculadora controcombobox.pdb
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\obj\Debug\Calculadora controcombobox.csprojResolveAssemblyReference.cache
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\obj\Debug\Calculadora_controcombobox.Form1.resources
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\obj\Debug\Calculadora_controcombobox.Properties.Resources.resources
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\obj\Debug\Calculadora controcombobox.csproj.GenerateResource.Cache
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\obj\Debug\Calculadora controcombobox.exe
+C:\Users\MI PC\OneDrive\Escritorio\todo\Programacion orientada a objetos2022\Calculadora controcombobox\Calculadora controcombobox\obj\Debug\Calculadora controcombobox.pdb
